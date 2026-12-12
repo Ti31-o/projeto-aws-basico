@@ -1,0 +1,4 @@
+# Biblioteca oficial da AWS para Python.
+# Só é necessária no MODO REAL (falar com o S3 de verdade).
+# O modo demo e os testes funcionam sem ela.
+boto3

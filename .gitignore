@@ -1,0 +1,14 @@
+# Credenciais e configurações locais — NUNCA commitar
+.env
+.aws/
+
+# Arquivos gerados pelo Python
+__pycache__/
+*.pyc
+
+# Pasta que simula o bucket no modo demo
+demo_bucket/
+
+# Ambiente virtual
+venv/
+.venv/
